@@ -1,0 +1,2 @@
+* generate a new self-signed local CA cert
+openssl req -x509 -nodes -newkey rsa:4096 -keyout cakey.pem -out cacert.pem -sha256 -days 15 -subj '/CN=Local CA/C=US/ST=Washington/L=Seattle/O=Home'
